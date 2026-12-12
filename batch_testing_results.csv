@@ -1,0 +1,16 @@
+Dataset,Records,Correct,Accuracy (%),Baseline Calls,Adaptive Calls,Reduction (%),Emergency Records,Correct Emergencies
+emergency_seed_1 (2).csv,300,292,97.33,300,86,71.33,15,15
+emergency_seed_2.csv,300,300,100.0,300,74,75.33,15,15
+emergency_seed_3.csv,300,296,98.67,300,84,72.0,15,15
+emergency_seed_4.csv,300,298,99.33,300,75,75.0,15,15
+emergency_seed_5.csv,300,287,95.67,300,97,67.67,15,15
+light_seed_1.csv,300,300,100.0,300,60,80.0,0,0
+light_seed_2.csv,300,300,100.0,300,60,80.0,0,0
+light_seed_3.csv,300,300,100.0,300,60,80.0,0,0
+light_seed_4.csv,300,300,100.0,300,60,80.0,0,0
+light_seed_5.csv,300,299,99.67,300,62,79.33,0,0
+rush_seed_1.csv,300,270,90.0,300,141,53.0,0,0
+rush_seed_2.csv,300,280,93.33,300,135,55.0,0,0
+rush_seed_3.csv,300,285,95.0,300,141,53.0,0,0
+rush_seed_4.csv,300,284,94.67,300,142,52.67,0,0
+rush_seed_5.csv,300,275,91.67,300,146,51.33,0,0

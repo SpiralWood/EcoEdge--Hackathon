@@ -1,0 +1,4 @@
+Upper Threshold,Lower Threshold,Total Records,Estimated Correct,Held Correct,Estimated Accuracy (%),Held Accuracy (%),Field Differences,Adaptive Calls,Reduction (%),Emergency Accuracy (%)
+6,4,4500,4039,4039,89.76,89.76,0,1525,66.11,100.0
+8,6,4500,4366,4366,97.02,97.02,0,1423,68.38,100.0
+10,8,4500,4310,4310,95.78,95.78,0,1351,69.98,100.0
